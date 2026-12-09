@@ -6,6 +6,7 @@ days = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"]
 visitors = [42, 55, 61, 58, 76, 33, 18]
 
 charts = Path('charts')
+charts.mkdir(exist_ok=True)
 
 plt.figure(figsize=(8, 5))
 plt.plot(days, visitors, marker='o')
